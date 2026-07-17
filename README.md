@@ -1,5 +1,7 @@
 # ruanyf-weekly-contributor
 
+![ruanyf-weekly-contributor OG image](assets/og-image.png)
+
 一个面向 Codex/Claude 的 Skill，用于准备并投稿到 [阮一峰的网络日志周刊](https://github.com/ruanyf/weekly) 的 GitHub Issues。
 
 它覆盖从“参考近期标题风格”到“用户审核后使用 `gh` 创建公开 Issue”的完整流程，适用于开源项目、工具、网站、文章等类型的投稿。
@@ -21,6 +23,8 @@
 .
 ├── SKILL.md                      # Skill 主指令
 ├── README.md                     # 项目说明
+├── assets/
+│   └── og-image.png              # GitHub/Open Graph 预览图（1200×630）
 ├── templates/
 │   └── issue-template.md         # 投稿模板
 ├── scripts/
