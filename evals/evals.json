@@ -1,0 +1,23 @@
+{
+  "skill_name": "ruanyf-weekly-contributor",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "我有一个开源项目，想参考阮一峰周刊最近的标题格式写一个开源自荐 Issue。请先给我审核稿，不要提交。",
+      "expected_output": "使用 gh 读取近期 Issue 标题，生成中文标题和 Markdown 正文，并明确等待用户审核。",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "这是我的项目资料，按阮一峰周刊格式整理后提交：仓库 https://github.com/example/demo，官网 https://example.com。标题和正文先让我确认。",
+      "expected_output": "先输出完整投稿草稿；在用户明确批准前不运行 gh issue create。",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "我已经确认上一版投稿内容，请使用 gh 提交到 ruanyf/weekly，并把最终 Issue 链接返回给我。",
+      "expected_output": "使用 gh issue create 创建 Issue，成功后返回 GitHub Issue URL；失败时不自动重复创建。",
+      "files": []
+    }
+  ]
+}
